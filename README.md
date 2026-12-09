@@ -33,21 +33,9 @@ A big thank you to all the new friends we met at the [AI + Environment Summit 20
 
 Get in touch: **polar.bear.after.lunch [at] gmail [dot] com**
 
-## Funding status
+## Funding
 
-We have applied to two funding programmes and are waiting for both decisions:
-
-- [UniBE Digital Venture Fellowship](https://www.unibe.ch/research/funding_and_prizes/unibe_funding_schemes/digital_venture_fellowship/index_eng.html) — University of Bern
-- [Prototype Fund Switzerland](https://prototypefund.opendata.ch/en/) — Opendata.ch
-
-## Internship Positions
-
-If the funding is successful, we will offer **two paid internships** (November 2026 – February 2027):
-
-- **Machine Learning Engineer** — build the universal DO prediction model
-- **IoT & Sensor Systems Engineer** — design and deploy the field sensor station
-
-See the [Internship](./Internship/) folder for full specifications.
+We are applying to the [UniBE Venture Fellowship 2027](https://www.unibe.ch/research/funding_and_prizes/unibe_funding_schemes/venture_fellowship/index_eng.html) (University of Bern) to run a field pilot with five river sites in 2027.
 
 ## Contact
 
